@@ -1,0 +1,15 @@
+langchain
+langchain-classic
+langchain-community
+langchain-core
+langchain-text-splitters
+langchain-huggingface
+chromadb
+sentence-transformers
+pypdf
+tiktoken
+matplotlib
+Pillow
+numpy
+transformers
+torch
