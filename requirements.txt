@@ -1,0 +1,36 @@
+# Core LangChain
+langchain
+langchain-classic
+langchain-community
+langchain-core
+langchain-text-splitters
+langchain-huggingface
+
+# Vector Store & Embeddings
+chromadb
+sentence-transformers
+
+# Document Loaders
+pypdf
+python-docx
+beautifulsoup4
+lxml
+
+# Search
+rank_bm25
+
+# NLP
+nltk
+tiktoken
+
+# Visualization
+matplotlib
+Pillow
+
+# ML
+numpy
+transformers
+torch
+
+# Web Interface
+gradio
